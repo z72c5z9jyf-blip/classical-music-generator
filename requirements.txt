@@ -1,0 +1,10 @@
+mido
+matplotlib
+seaborn
+tensorflow
+# tensorflow-macOS   # Si CPU Apple Silicon
+keras
+numpy
+# tensorflow-metal   # Si GPU Apple Silicon
+# tensorflow-cuda    # Si GPU Nvidia
+# tensorflow-gpu     # Autres GPU
